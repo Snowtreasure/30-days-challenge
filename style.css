@@ -1,0 +1,15 @@
+a{
+  position:sticky;
+  left:50px;
+  top:10px;
+  right:50px;
+  background:#043567;
+  padding :10px;
+  color: #fff;
+  display: block;
+  text-align: center;
+}
+/**a {
+  color: #fff;
+  text-align: center;
+}**/
