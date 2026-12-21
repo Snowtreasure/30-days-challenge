@@ -42,4 +42,6 @@ a:hover {
  color: red;
  text-decoration: underline;
 }
-header h1, p {text-align: center;}
+header h1, p {text-align: center;
+ padding:2px;
+}
